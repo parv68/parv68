@@ -1,7 +1,7 @@
 # Building Local-First Infrastructure for Developers
 Creator of DevBoxOS, VaultSync, Aegis, and StegaShare.
 Focused on Rust, Go, TypeScript, and production-grade developer tooling.
-## Systems Engineer & Full Stack Developer
+## Systems Engineer & Full Stack Developer 
 
 I build **production-grade open-source infrastructure** — embedded runtimes, sync engines, authorization systems, and developer tools — mostly in **Rust**, **Go**, and **TypeScript**. When I'm not designing systems, I'm building full-stack web apps with the MERN stack.
 
