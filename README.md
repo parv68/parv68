@@ -1,7 +1,7 @@
 # Building Software & Infrastructure🚀
 Creator of DevBoxOS, VaultSync, Aegis, and StegaShare.
 Focused on Rust, Go, TypeScript, and production-grade developer tooling.
-##👨‍💻 Systems Engineer & Full Stack Developer
+## 👨‍💻 Systems Engineer & Full Stack Developer
 
 I build production-grade software products, open-source infrastructure, and developer tools — spanning embedded runtimes, distributed synchronization engines, authorization systems, and full-stack applications.
 
@@ -39,9 +39,9 @@ Beyond open-source infrastructure, I also build enterprise applications and busi
 
 ---
 
-#🏢 Product Development
+# 🏢 Product Development
 
-##🌐 Avyron — Education & Institute ERP
+## 🌐 Avyron — Education & Institute ERP
 
 A unified institutional management platform connecting academic, administrative, financial, and operational workflows.
 
