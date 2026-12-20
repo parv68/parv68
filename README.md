@@ -1,9 +1,13 @@
-# Building Local-First Infrastructure for Developers
+# Building Software & Infrastructure🚀
 Creator of DevBoxOS, VaultSync, Aegis, and StegaShare.
 Focused on Rust, Go, TypeScript, and production-grade developer tooling.
-## Systems Engineer & Full Stack Developer 
+##👨‍💻 Systems Engineer & Full Stack Developer
 
-I build **production-grade open-source infrastructure** — embedded runtimes, sync engines, authorization systems, and developer tools — mostly in **Rust**, **Go**, and **TypeScript**. When I'm not designing systems, I'm building full-stack web apps with the MERN stack.
+I build production-grade software products, open-source infrastructure, and developer tools — spanning embedded runtimes, distributed synchronization engines, authorization systems, and full-stack applications.
+
+My work focuses on Rust, Go, and TypeScript, with an interest in system design, local-first architecture, backend engineering, database systems, and developer experience.
+
+Beyond open-source infrastructure, I also build enterprise applications and business software, including educational ERP platforms designed to solve real-world operational problems.
 
 ---
 
@@ -34,6 +38,52 @@ I build **production-grade open-source infrastructure** — embedded runtimes, s
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
 ---
+
+#🏢 Product Development
+
+##🌐 Avyron — Education & Institute ERP
+
+A unified institutional management platform connecting academic, administrative, financial, and operational workflows.
+
+Avyron is an independently developed ERP platform designed for educational institutions. It brings essential institutional operations into a modular, interconnected system.
+
+Core capabilities:
+
+Academic Management: Admissions, student records, academic sessions, examinations, timetables, and syllabus management.
+
+Financial Management: Fee management, automated fee generation, expenses, and financial workflows.
+
+Human Resources: Employee management, payroll, and institutional staff operations.
+
+Institutional Operations: Organization management, role-based access control, and interconnected administrative workflows.
+
+Multi-Tenant Architecture: Isolated institutional data, organization management, and scalable application architecture.
+
+AI Integration: AI-powered capabilities and Model Context Protocol (MCP) integration for intelligent workflows and tool-based interactions.
+
+## 🏫 Gyansetu — Multi-Tenant School ERP
+
+A production-ready school management platform built to simplify academic and administrative operations.
+
+Developed as part of my professional experience at Ruhil Future Technologies, Gyansetu is a multi-tenant School ERP supporting real educational institutions.
+
+Core capabilities:
+
+Student profile and teacher management.
+
+Attendance, timetable, and transport management.
+
+Fee management, automated fee generation, salary, and expense tracking.
+
+Parent portal and role-based access for administrators, teachers, parents, and students.
+
+School-specific syllabus tracking and academic reporting.
+
+AI-powered quiz generation and student performance analytics.
+
+Multi-tenant architecture with institution-level data isolation.
+
+Contributed to the development of the platform, independently implementing more than 80% of its codebase while collaborating with the team on other products and integrations.
 
 ## 🏗️ Open Source Projects
 
@@ -115,7 +165,7 @@ A cross-platform steganography app that hides any file (PDF, ZIP, DOCX) inside a
 ---
 
 ## 📫 How to reach me
-
+I'm open to software engineering opportunities, technical collaborations, and open-source contributions.
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white)](mailto:parvruhil68@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/parv-ruhil-429659290/)
 
